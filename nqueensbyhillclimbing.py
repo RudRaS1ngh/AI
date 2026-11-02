@@ -21,7 +21,7 @@ print(swap)
 print(lows(swap))
 
 while(lows(swap)[0]!=0):
-    switch=swap[lows(swap)[1]]
+    switch=swap[lows(swap)[1]][0]
     state[switch[0]],state[switch[1]]=state[switch[1]],state[switch[0]]
     swap=[((0,1),h_cost(state,0,1)),((0,2),h_cost(state,0,2)),((0,3),h_cost(state,0,3)),((1,2),h_cost(state,1,2)),((1,3),h_cost(state,1,3)),((2,3),h_cost(state,2,3))]
     print(swap)
